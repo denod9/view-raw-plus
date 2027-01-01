@@ -1,0 +1,15 @@
+{
+  "name": "ViewRaw+",
+  "description": "View raw JSON and content for regular and ephemeral (\"Only you can see this\") messages",
+  "authors": [
+    {
+      "name": "Deno",
+      "id": "0"
+    }
+  ],
+  "main": "index.js",
+  "vendetta": {
+    "icon": "ChatIcon"
+  },
+  "hash": "20582d77e511b8d488c169c042564da4ca907488e05ba59a30c372aedb94edcd"
+}

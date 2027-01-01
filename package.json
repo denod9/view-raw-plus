@@ -1,0 +1,11 @@
+{
+  "name": "view-raw-plus",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Revenge / Bunny / Vendetta plugin to inspect raw JSON of regular and ephemeral messages",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node --check dist/index.js && node test/smoke.mjs"
+  }
+}
